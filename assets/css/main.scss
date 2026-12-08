@@ -144,27 +144,39 @@ h1:before, .anchor:before {
 }
 
 body.frosty-space {
+    --ivory: #f1ede3;
+    --frost: #8995a3;
+    --champagne: #c3b092;
+    --gold: #a68b55;
+    --slate: #343c47;
+    --iron: #191e25;
     margin: 0;
     min-height: 100vh;
-    background: #100e0c;
-    color: #f3ebe3;
-    font-family: "Cormorant Garamond", Palatino, "Palatino Linotype", Georgia, serif;
+    background: var(--ivory);
+    color: var(--slate);
+    font-family: "EB Garamond", Palatino, Georgia, serif;
     font-weight: 400;
-}
-
-body.frosty-space::before {
-    content: "";
-    pointer-events: none;
-    position: fixed;
-    inset: 0;
-    opacity: 0.18;
-    background-image: radial-gradient(rgba(255, 255, 255, 0.18) 0.6px, transparent 0.6px);
-    background-size: 3px 3px;
-    mix-blend-mode: overlay;
+    line-height: 1.5;
 }
 
 body.frosty-space a {
-    color: inherit;
+    color: var(--slate);
+    text-decoration: none;
+}
+
+body.frosty-space a:hover {
+    color: var(--iron);
+}
+
+body.frosty-space a:focus-visible {
+    outline: 2px solid var(--slate);
+    outline-offset: 3px;
+}
+
+body.frosty-space h1,
+body.frosty-space h2,
+body.frosty-space p {
+    font-weight: 400;
 }
 
 body.frosty-space figure {
@@ -175,178 +187,216 @@ body.frosty-space figure {
 body.frosty-space img {
     margin: 0;
     border-radius: 0;
+    max-width: 100%;
 }
 
-.frosty-home {
-    position: fixed;
-    z-index: 2;
-    top: 1.4rem;
-    left: 1.5rem;
-    color: #f3ebe3;
-    text-decoration: none;
+.house-bar,
+.house-hero,
+.house-chronicle,
+.house-footer-inner {
+    width: min(1040px, calc(100% - 32px));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.house-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 0 8px;
+}
+
+.house-sigil {
+    display: block;
+    flex: 0 0 auto;
+    width: 40px;
+    height: 50px;
+}
+
+.house-word {
+    margin: 0;
+    font-family: Cinzel, "Times New Roman", serif;
+    font-size: 0.95rem;
+    font-weight: 500;
     letter-spacing: 0.22em;
     text-transform: uppercase;
-    font-size: 0.72rem;
-    opacity: 0.7;
 }
 
-.frosty-home:hover {
-    opacity: 1;
+.house-nav {
+    margin-left: auto;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.04em;
 }
 
-.frosty-hero {
-    min-height: 100vh;
+.house-hero {
     display: grid;
-    grid-template-columns: minmax(260px, 0.8fr) minmax(280px, 1.1fr);
-    gap: 3rem;
+    grid-template-columns: minmax(240px, 0.9fr) minmax(260px, 1fr);
+    gap: 48px;
     align-items: center;
-    padding: 6rem 8vw 4rem;
-    box-sizing: border-box;
+    padding: 48px 0 64px;
 }
 
-.frosty-kicker {
-    margin: 0 0 0.4rem;
-    letter-spacing: 0.28em;
-    font-size: 1rem;
-    opacity: 0.7;
+.house-kicker {
+    margin: 0 0 8px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    color: var(--frost);
 }
 
-.frosty-hero h1 {
+.house-hero h1 {
     margin: 0;
-    padding: 0;
-    border: 0;
-    font-family: "Cormorant Garamond", Palatino, Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(4.2rem, 8vw, 7.5rem);
-    line-height: 0.9;
+    font-family: Cinzel, "Times New Roman", serif;
+    font-size: clamp(3rem, 6vw, 4.5rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--iron);
+}
+
+.house-royal {
+    max-width: 36rem;
+    margin: 24px 0 0;
+    font-size: 1.35rem;
+    line-height: 1.45;
+}
+
+.house-portrait {
+    justify-self: end;
+    width: min(100%, 440px);
+    padding: 8px;
+    border: 2px solid var(--gold);
+    background: var(--ivory);
+    box-shadow: 6px 6px 0 var(--iron);
+}
+
+.house-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.house-sprite {
+    margin-top: 24px;
+}
+
+.pixel-cat {
+    display: block;
+    width: 80px;
+    height: 80px;
+    shape-rendering: crispEdges;
+}
+
+.pixel-cat .lids {
+    opacity: 0;
+}
+
+.house-chronicle {
+    padding: 16px 0 64px;
+}
+
+.house-chronicle h2,
+.house-footer h2 {
+    margin: 0 0 24px;
+    font-family: Cinzel, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.house-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.house-gallery figure {
+    margin: 0;
+}
+
+.house-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--gold);
+}
+
+.house-gallery figcaption {
+    margin-top: 8px;
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+.house-footer {
+    background: var(--iron);
+    color: var(--ivory);
+}
+
+.house-footer-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 0;
+}
+
+.house-motto {
+    margin: 0;
+    font-family: Cinzel, "Times New Roman", serif;
+    font-size: 1rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
-.frosty-epithets {
-    list-style: none;
-    margin: 1.6rem 0 0;
-    padding: 1.2rem 0 0;
-    border-top: 1px solid rgba(212, 175, 120, 0.45);
-    max-width: 16rem;
-}
-
-.frosty-epithets li {
-    margin: 0;
-    padding: 0.18rem 0;
-    font-style: italic;
-    font-size: 1.35rem;
-    line-height: 1.35;
-    color: rgba(243, 235, 227, 0.86);
-}
-
-.frosty-hero-frame {
-    justify-self: end;
-    width: min(100%, 520px);
-    padding: 0.7rem;
-    background: linear-gradient(160deg, #e7d3a1, #8c6a3a 42%, #f0e2c0);
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
-}
-
-.frosty-hero-frame img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.frosty-salon {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 2.5rem 2rem;
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 2rem 8vw 6rem;
-    box-sizing: border-box;
-}
-
-.frosty-frame {
-    margin: 0;
-}
-
-.frosty-frame img {
-    display: block;
-    width: 100%;
-    height: auto;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
-    transition: transform 0.5s ease;
-}
-
-.frosty-frame figcaption {
-    margin-top: 0.75rem;
-    font-style: italic;
-    letter-spacing: 0.04em;
-    font-size: 1.2rem;
-    color: rgba(243, 235, 227, 0.72);
-}
-
-.frosty-frame--window {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-}
-
-.frosty-frame--chonk {
-    grid-column: 2;
-    margin-top: 4.5rem;
-}
-
-.frosty-frame--night {
-    grid-column: 1 / -1;
-    width: min(100%, 820px);
-    justify-self: center;
-    margin-top: 1rem;
-}
-
-.frosty-frame:hover img {
-    transform: translateY(-4px);
-}
-
 @media (max-width: 800px) {
-    .frosty-hero {
-        grid-template-columns: 1fr;
-        min-height: auto;
-        gap: 2rem;
-        padding: 5.5rem 1.25rem 2.5rem;
+    .house-bar {
+        padding-top: 16px;
     }
 
-    .frosty-hero-frame {
+    .house-hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 32px 0 48px;
+    }
+
+    .house-portrait {
         justify-self: stretch;
         width: 100%;
         order: -1;
+        box-shadow: 4px 4px 0 var(--iron);
     }
 
-    .frosty-hero-frame img {
-        max-height: 58vh;
-        object-fit: cover;
-        object-position: center 18%;
-    }
-
-    .frosty-hero h1 {
-        font-size: 3.4rem;
-    }
-
-    .frosty-salon {
+    .house-gallery {
         grid-template-columns: 1fr;
-        padding: 1rem 1.25rem 4rem;
-        gap: 2rem;
-    }
-
-    .frosty-frame--window,
-    .frosty-frame--chonk,
-    .frosty-frame--night {
-        grid-column: auto;
-        grid-row: auto;
-        margin-top: 0;
-        width: 100%;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .frosty-frame img {
-        transition: none;
+@media (prefers-reduced-motion: no-preference) {
+    .pixel-cat .lids {
+        animation: house-blink 4.8s steps(1, end) infinite;
+    }
+
+    .house-sigil {
+        transition: transform 120ms steps(2, end);
+    }
+
+    .house-bar a:hover .house-sigil,
+    .house-footer a:hover .house-sigil {
+        transform: translateY(-2px);
+    }
+}
+
+@keyframes house-blink {
+    0%,
+    86%,
+    100% {
+        opacity: 0;
+    }
+
+    90%,
+    96% {
+        opacity: 1;
     }
 }

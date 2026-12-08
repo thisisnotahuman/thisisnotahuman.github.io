@@ -1,53 +1,68 @@
 ---
 layout: null
 permalink: /frosty/
-title: Frosty
+title: House Frosty
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frosty</title>
+    <title>House Frosty</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pixelify+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=4">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
   </head>
   <body class="frosty-space">
-    <a class="frosty-home" href="{{ '/' | relative_url }}">Home</a>
+    <header class="house-bar">
+      <a href="{{ '/' | relative_url }}" aria-label="Home">
+        {% include frosty-sigil.html %}
+      </a>
+      <p class="house-word">House Frosty</p>
+      <nav class="house-nav" aria-label="House">
+        <a href="{{ '/' | relative_url }}">Home</a>
+      </nav>
+    </header>
 
-    <section class="frosty-hero">
-      <div class="frosty-hero-copy">
-        <p class="frosty-kicker">:3</p>
-        <h1>Frosty</h1>
-        <ul class="frosty-epithets">
-          <li>the Chonk</li>
-          <li>the Wintermelon</li>
-          <li>Khal of the Couch</li>
-          <li>Breaker of Snacks</li>
-          <li>Father of Loaves</li>
-        </ul>
+    <main>
+      <section class="house-hero">
+        <div>
+          <p class="house-kicker">House Frosty</p>
+          <h1>Frosty</h1>
+          <p class="house-royal">And I have Frosty — the Chonk, the Wintermelon, Khal of the Couch, Breaker of Snacks, and Father of Loaves.</p>
+          {% include frosty-sprite.html %}
+        </div>
+        <figure class="house-portrait">
+          <img src="{{ '/images/f1.jpg' | relative_url }}" alt="Frosty, a round blue-golden British Shorthair with a pale belly, held up toward the camera">
+        </figure>
+      </section>
+
+      <section class="house-chronicle" aria-labelledby="chronicle-title">
+        <h2 id="chronicle-title">The Royal Chronicle</h2>
+        <div class="house-gallery">
+          <figure>
+            <img src="{{ '/images/f2.jpg' | relative_url }}" alt="Frosty by a window, face half in daylight">
+            <figcaption>the Wintermelon</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/images/f3.jpg' | relative_url }}" alt="Frosty loafing in warm light, paws stretched forward">
+            <figcaption>Khal of the Couch</figcaption>
+          </figure>
+          <figure>
+            <img src="{{ '/images/f4.jpg' | relative_url }}" alt="Frosty standing on a shelf at night, eyes bright">
+            <figcaption>Father of Loaves</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="house-footer">
+      <div class="house-footer-inner">
+        {% include frosty-sigil.html %}
+        <p class="house-motto">Dinner Is Coming.</p>
       </div>
-      <figure class="frosty-hero-frame">
-        <img src="{{ '/images/f3.jpg' | relative_url }}" alt="Frosty in warm light, paws stretched forward">
-      </figure>
-    </section>
-
-    <section class="frosty-salon">
-      <figure class="frosty-frame frosty-frame--window">
-        <img src="{{ '/images/f2.jpg' | relative_url }}" alt="Frosty by the window">
-        <figcaption>the Wintermelon</figcaption>
-      </figure>
-      <figure class="frosty-frame frosty-frame--chonk">
-        <img src="{{ '/images/f1.jpg' | relative_url }}" alt="Frosty being held">
-        <figcaption>the Chonk</figcaption>
-      </figure>
-      <figure class="frosty-frame frosty-frame--night">
-        <img src="{{ '/images/f4.jpg' | relative_url }}" alt="Frosty on a shelf at night">
-        <figcaption>Father of Loaves</figcaption>
-      </figure>
-    </section>
+    </footer>
   </body>
 </html>
