@@ -55,10 +55,17 @@
         display: flex;
         width: 100%;
         order: 2;
-        img {
+        > div {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
             max-width: 400px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
             box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
+            object-fit: contain;
         }
     }
     
@@ -128,11 +135,9 @@ h1:before, .anchor:before {
 }
 
 .badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
-    position: absolute;
-    margin-top: .5em;
-    margin-left: -.5em;
+    display: inline-block;
+    padding: .15em 1rem;
+    margin-bottom: .6em;
     color: white;
     background-color: #00369f;
     font-size: .8em;
