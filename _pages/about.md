@@ -96,11 +96,16 @@ And I have Frosty.
 
 # Projects
 
+<div class='paper-box'><div class='paper-box-image'><div><a href='https://egolearn.org'><img src='images/egolearn.png' alt="EgoLearn: learn from first-person video" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
 [**EgoLearn**](https://egolearn.org)
 
 - An open-source toolkit for training and evaluating models on first-person video, built with the Agentic Learning AI Lab.
 - It trains BabyCL, V-JEPA 2, and MAE on one chronological pass through egocentric video, and compares streaming learning with offline training under the same evaluation protocol.
 - Datasets include SAYCam, BabyView, KrishnaCam, and Walking Tours. Probes cover word learning, visual recognition, shape bias, and spatial relations.
+</div>
+</div>
 
 
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
