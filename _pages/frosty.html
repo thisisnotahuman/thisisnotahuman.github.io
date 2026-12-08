@@ -9,30 +9,44 @@ title: Frosty
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Frosty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
   </head>
   <body class="frosty-space">
-    <div class="frosty-bar">
-      <a class="frosty-home" href="{{ '/' | relative_url }}">Home</a>
-      <span class="frosty-mark">:3</span>
-    </div>
-    <header class="frosty-intro">
-      <h1>Frosty</h1>
-      <p>the Chonk, the Wintermelon, Khal of the Couch, Breaker of Snacks, and Father of Loaves.</p>
-    </header>
-    <section class="frosty-wall">
-      <figure>
+    <a class="frosty-home" href="{{ '/' | relative_url }}">Home</a>
+
+    <section class="frosty-hero">
+      <div class="frosty-hero-copy">
+        <p class="frosty-kicker">:3</p>
+        <h1>Frosty</h1>
+        <ul class="frosty-epithets">
+          <li>the Chonk</li>
+          <li>the Wintermelon</li>
+          <li>Khal of the Couch</li>
+          <li>Breaker of Snacks</li>
+          <li>Father of Loaves</li>
+        </ul>
+      </div>
+      <figure class="frosty-hero-frame">
+        <img src="{{ '/images/f3.jpg' | relative_url }}" alt="Frosty in warm light, paws stretched forward">
+      </figure>
+    </section>
+
+    <section class="frosty-salon">
+      <figure class="frosty-frame frosty-frame--window">
         <img src="{{ '/images/f2.jpg' | relative_url }}" alt="Frosty by the window">
+        <figcaption>the Wintermelon</figcaption>
       </figure>
-      <figure>
-        <img src="{{ '/images/f3.jpg' | relative_url }}" alt="Frosty in warm light">
-      </figure>
-      <figure>
+      <figure class="frosty-frame frosty-frame--chonk">
         <img src="{{ '/images/f1.jpg' | relative_url }}" alt="Frosty being held">
+        <figcaption>the Chonk</figcaption>
       </figure>
-      <figure>
+      <figure class="frosty-frame frosty-frame--night">
         <img src="{{ '/images/f4.jpg' | relative_url }}" alt="Frosty on a shelf at night">
+        <figcaption>Father of Loaves</figcaption>
       </figure>
     </section>
   </body>
