@@ -259,8 +259,18 @@ body.frosty-space img {
 .house-royal {
     max-width: 36rem;
     margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
     font-size: 1.35rem;
-    line-height: 1.45;
+    line-height: 1.35;
+}
+
+.house-royal li {
+    margin: 0;
+}
+
+.house-royal li + li {
+    margin-top: 0.2em;
 }
 
 .house-portrait {
