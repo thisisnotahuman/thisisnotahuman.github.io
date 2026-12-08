@@ -94,14 +94,13 @@ And I have Frosty.
 </div>
 
 
-# EgoLearn
+# Projects
 
 [**EgoLearn**](https://egolearn.org)
 
 - An open-source toolkit for training and evaluating models on first-person video, built with the Agentic Learning AI Lab.
 - It trains BabyCL, V-JEPA 2, and MAE on one chronological pass through egocentric video, and compares streaming learning with offline training under the same evaluation protocol.
 - Datasets include SAYCam, BabyView, KrishnaCam, and Walking Tours. Probes cover word learning, visual recognition, shape bias, and spatial relations.
-- [Code](https://github.com/egolearn/egolearn)
 
 
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
