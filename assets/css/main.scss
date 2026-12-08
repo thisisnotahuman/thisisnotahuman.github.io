@@ -319,6 +319,12 @@ body.frosty-space img {
         order: -1;
     }
 
+    .frosty-hero-frame img {
+        max-height: 58vh;
+        object-fit: cover;
+        object-position: center 18%;
+    }
+
     .frosty-hero h1 {
         font-size: 3.4rem;
     }
