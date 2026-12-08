@@ -143,6 +143,81 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+body:not(.frosty-space) {
+    background-color: #f3f1ec;
+    color: #2c3338;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body:not(.frosty-space)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    pointer-events: none;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+body:not(.frosty-space) h1,
+body:not(.frosty-space) h2,
+body:not(.frosty-space) h3 {
+    color: #1c2226;
+}
+
+body:not(.frosty-space) a {
+    color: #1d4e89;
+}
+
+body:not(.frosty-space) a:visited {
+    color: #1d4e89;
+}
+
+body:not(.frosty-space) a:hover {
+    color: #163a66;
+}
+
+body:not(.frosty-space) .masthead {
+    background-color: rgba(251, 250, 247, 0.94);
+    border-bottom-color: rgba(36, 40, 44, 0.08);
+}
+
+body:not(.frosty-space) .masthead__menu-item a {
+    color: #3c444a;
+}
+
+body:not(.frosty-space) .masthead__menu-item a:hover {
+    color: #1c2226;
+}
+
+body:not(.frosty-space) .page__content h1 {
+    border-bottom-color: rgba(36, 40, 44, 0.1);
+}
+
+body:not(.frosty-space) .page__footer {
+    background-color: #e8e4dc;
+    border-top-color: rgba(36, 40, 44, 0.08);
+    color: #5c656c;
+}
+
+body:not(.frosty-space) .author__avatar img {
+    border-color: rgba(36, 40, 44, 0.12);
+    box-shadow: 0 1px 1px rgba(28, 32, 36, 0.04), 0 8px 18px rgba(28, 32, 36, 0.06);
+}
+
+body:not(.frosty-space) .paper-box {
+    border-bottom-color: rgba(36, 40, 44, 0.08);
+}
+
+body:not(.frosty-space) .paper-box-image img {
+    box-shadow: 0 0 0 1px rgba(36, 40, 44, 0.06), 0 10px 24px rgba(28, 32, 36, 0.08);
+}
+
+body:not(.frosty-space) .badge {
+    background-color: #1e3a5f;
+}
+
 body.frosty-space {
     --ivory: #f1ede3;
     --frost: #8995a3;
