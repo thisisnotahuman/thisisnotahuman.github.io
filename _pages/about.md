@@ -35,7 +35,7 @@ And I have Frosty — the cutest little cat ever :33333333
   
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 · BabyVLM Oral</div><img src='images/babycl_main.png' alt="BabyCL overview" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 · NeurIPS 2026 BabyVLM Oral</div><img src='images/babycl_main.png' alt="BabyCL overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Continual Visual and Verbal Learning Through a Child’s Egocentric Input**](https://drive.google.com/file/d/1LzVTqP1FEBXMi36XvIyWp4CjYr1R9E78/view?usp=share_link)
