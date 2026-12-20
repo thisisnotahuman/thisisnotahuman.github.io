@@ -49,7 +49,7 @@ And I have Frosty.
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='images/mithumanoid.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='images/fsnn.png' alt="Fully spiking neural network for legged robots" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Fully Spiking Neural Network for Legged Robots**](https://arxiv.org/abs/2310.05022)
