@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Xiaoyang (Xavier) Jiang"
-  avatar           : "images/avatar.jpg"
+  avatar           : "images/portrait.jpg"
   bio              : "Center of Data Science, New York University"
   location         : "Sunnyvale, United States"
   employer         :
