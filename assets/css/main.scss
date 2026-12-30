@@ -416,13 +416,13 @@ body.frosty-space img {
 }
 
 .house-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    columns: 3;
+    column-gap: 24px;
 }
 
 .house-gallery figure {
-    margin: 0;
+    margin: 0 0 24px;
+    break-inside: avoid;
 }
 
 .house-gallery img {
@@ -430,12 +430,6 @@ body.frosty-space img {
     width: 100%;
     height: auto;
     border: 2px solid var(--gold);
-}
-
-.house-gallery figcaption {
-    margin-top: 8px;
-    font-size: 1.15rem;
-    font-style: italic;
 }
 
 .house-footer {
@@ -477,7 +471,7 @@ body.frosty-space img {
     }
 
     .house-gallery {
-        grid-template-columns: 1fr;
+        columns: 1;
     }
 }
 
